@@ -1,0 +1,98 @@
+LE SERMENT DES CENDRES — version 4.5
+
+Pour jouer : double-cliquez JOUER.bat (Windows) : le jeu s'ouvre dans Edge, en fenêtre d'application,
+avec la manette, le son et les vidéos. Sinon, ouvrez index.html dans un navigateur (Chrome, Edge, Firefox).
+Si la manette ne répond pas : Menu > « Tester la manette ».
+La partie se sauvegarde toute seule. Menu > « Copier un code de sauvegarde » pour la reprendre ailleurs.
+
+Contenu : prologue, acte I (Ysmérie, Orvane, Sombrecime : on n'a le temps d'en faire que deux),
+acte II (le procès), acte III (4 variantes selon le verdict), 5 fins et un épilogue qui reprend vos choix.
+
+Manette (disposition Xbox) :
+  A valider, ouvrir, actionner · B retour (en donjon : potions et alliés) · X fouiller · Y carnet
+  LB souffler un moment (en donjon) · RB niveau · ⧉ View : carte du donjon · ☰ Menu : menu
+  LT / RT : zoom · stick gauche : marcher · stick droit : faire défiler
+Clavier en donjon : flèches ou ZQSD, Espace/Entrée, F fouiller, R souffler, P potions, M carte, C carnet, Échap menu.
+JOUER.bat ouvre le jeu en plein écran ; « Quitter le jeu » (accueil ou menu) ferme aussi le petit serveur.
+
+Nouveautés 4.5 : corrections téléphone
+  - L'Éclaireur, Brann, l'Effacé et l'Ombre sans voix regardent enfin dans le sens de la marche.
+  - Le combat ne se ferme plus quand on fait défiler la page sur téléphone, et tient dans l'écran.
+
+Nouveautés 4.4 : téléphone et tablette
+  - Stick tactile pour marcher dans les donjons (Menu > Stick tactile), actions repliées derrière le bouton ⋯,
+    barre du haut compacte. Version fichier unique : Serment_des_Cendres_mobile.html.
+
+Nouveautés 4.1 à 4.3
+  - Décors, personnages et ennemis des nouveaux lieux, 7 nouvelles musiques, 19 ennemis animés sur le plateau.
+  - Les super attaques filmées (video/attaques/) jouent presque en entier (environ 5 s) : clic pour passer.
+  - Narration enregistrée complète (narr/).
+  - Tous les pions vérifiés : chacun regarde dans le sens où il marche.
+
+Nouveautés 4.0 : un monde plus grand
+  - L'enquête dure 14 jours (procès au matin du 15e).
+  - 8 nouveaux lieux sur la carte de Vaëlmor : le Gué-aux-Saules, le Monastère de Brumecombe,
+    le Sanctuaire de l'Aube Perdue, les Pierres d'Aldwen, Port-Senheir, les Marais de Fendebrume,
+    le Col des Corbeaux, les Mines de Grisemine. Et les égouts, sous Haute-Ferre.
+  - 8 nouveaux donjons générés, avec leurs boss.
+  - Carnet > Quêtes : 10 quêtes qui font voyager d'une région à l'autre, et une quête personnelle
+    par compagnon (« Discuter au coin du feu » dans les auberges). Elle débloque son Éveil.
+  - Maîtresse Ysolde, à Brumecombe, récompense les livres retrouvés (32 livres à trouver).
+  - Chaque compagnon a son arbre de compétences (2 voies + un Éveil), ses caractéristiques,
+    une arme et un talisman. Niveau > un onglet par personnage (« Répartir automatiquement »).
+  - Talismans pour le héros, nouveaux remèdes (Tonique du Gué, Eau de l'Aube), marchands.
+  - Voix des personnages : chaque PNJ parle avec sa propre voix (Menu > Voix des personnages).
+    L'enregistreur outils/narration fait de même.
+  - Images : PROMPTS_FLOW_LIEUX.md (20 décors, 12 personnages, 19 ennemis), puis
+    outils/DETOURER_PORTRAITS.bat pour les versions détourées. En attendant, le jeu prend
+    une image proche.
+
+Nouveautés 2.2 : le narrateur
+  - Le texte des pages est lu à voix haute (Menu > Narrateur, débit, choix de la voix).
+  - Sans rien installer, le jeu utilise les voix du navigateur. Les plus belles sont dans Microsoft Edge
+    (« Henri » ou « Rémy », voix naturelles).
+  - Pour une narration enregistrée, identique partout et hors ligne : double-cliquez
+    outils/narration/ENREGISTRER_LE_NARRATEUR.bat (gratuit, voix Microsoft, il faut Python).
+    Il crée le dossier narr/ et met à jour js/narration.js.
+  - Les paragraphes qui manquent encore se collectent pendant que vous jouez :
+    Menu > « Exporter les textes à enregistrer », posez le fichier dans outils/narration/ et relancez le .bat.
+
+Nouveautés 2.1 :
+  - Tout se joue à la manette, partout (menus, création du héros avec clavier virtuel, combats, cartes, carnet)
+      Stick / croix : se déplacer ou choisir · A valider · B retour · X fouiller · Y carnet
+      LB/RB : boutons de la page (sur le plateau) · LT/RT : zoom · stick droit : faire défiler
+      Select : carte du donjon (sinon progression) · Start : menu
+  - Carte du donjon : touche M, bouton « Carte du donjon » ou Select
+  - Donjons à plusieurs niveaux (2 à 3), gardiens d'escalier, embuscades sur les routes
+  - Difficulté au choix (facile / normale / difficile), modifiable dans le menu
+  - Vidéos : cinématiques et écran titre animé (dossier video/, voir PROMPTS_VIDEOS.md)
+
+Nouveautés 2.0 :
+  - Donjons tirés au sort à chaque nouvelle partie (salles secrètes, énigmes : leviers, statues, devinettes, sceaux)
+  - Combat à barre de temps (le temps s'arrête pendant que vous choisissez), animations, coups critiques
+  - Altérations d'état et remèdes (antidote, onguent, sels, élixir, panacée) chez les marchands
+  - Progression : bouton « Niveau + » (2 points de caractéristiques et 1 pouvoir par niveau)
+  - Manette : A valider, B retour, X fouiller, Y carnet, Start menu, Select progression, LB/RB cibles
+  - Musique (musique/) et bruitages (sons/), réglables dans le menu
+
+Images : générez-les dans Google Flow avec les fichiers PROMPTS_GOOGLE_FLOW_*.md
+et rangez-les dans img/ avec le nom exact indiqué (.jpg ou .png).
+Tant qu'une image manque, le jeu affiche un lavis et le nom du fichier attendu.
+
+Organisation :
+  js/moteur.js             scènes, dés, combat, carnet, sauvegarde
+  js/explo.js              plateaux à cases (donjons) et cartes décorées (extérieur)
+  js/donjons.js            générateur de donjons aléatoires et énigmes
+  js/progression.js        niveaux, pouvoirs, caractéristiques
+  js/compagnons.js         arbres des compagnons, équipement, écran Progression
+  js/monde.js              nouveaux lieux, donjons, ennemis, journal de quêtes
+  js/monde_scenes.js       scènes, PNJ et quêtes des nouveaux lieux
+  js/sons.js / manette.js  musique, bruitages, manette
+  js/videos.js             décors animés et cinématiques
+  js/prologue.js           la nuit du Concile, les caves du Bastion
+  js/acte1_ysmerie.js      carte du monde, calendrier des 14 jours, la Sylve, Lysandre, l'Arbre-Mémoire
+  js/communs.js            la Lame de Cendre, le Chasseur Pâle, le quinzième jour
+  js/acte1_orvane.js       Haute-Ferre, la princesse, les Catacombes Royales, le Veilleur
+  js/acte1_sombrecime.js   Varkhal, Brann, la Forge Engloutie, l'œuf de Velmira
+  js/acte2_proces.js       le procès
+  js/acte3.js              le réveil, les Terres Grises, le Puits des Ailes, les fins, l'épilogue
